@@ -1,0 +1,28 @@
+{
+    "name": "hydina/archaster-player",
+    "description": "Archaster Player widget for Yii2",
+    "keywords": ["yii2", "extension", "widget", "player", "video", "archaster"],
+    "type": "yii2-extension",
+    "license": "GPL-3.0-only",
+    "authors": [
+        {
+            "name": "Raymond Turchin",
+            "email": "hydina@defina.ee",
+            "homepage": "https://hydina.netlify.app",
+			"role": "Creator"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/hydina/archaster-player/issues",
+        "source": "https://github.com/hydina/archaster-player"
+    },
+    "require": {
+        "php": "^8.4",
+        "yiisoft/yii2": "^2.0.45"
+    },
+    "autoload": {
+        "psr-4": {
+            "Hydina\\ArchasterPlayer\\": ""
+        }
+    }
+}
